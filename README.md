@@ -24,7 +24,12 @@ Durante o **Bootcamp Caixa**, explorei a aplicação direta da IA e do Python em
 - **Inteligência Artificial**: criação de prompts, geração de conteúdo e apps inteligentes.  
 - **Power BI**: dashboards e análise de dados.  
 - **Big Data**: engenharia e manipulação de grandes volumes de informação.  
-- **MVPs e RPD**: prototipagem rápida e validação de ideias.  
+- **MVPs e RPD**: prototipagem rápida e validação de ideias.
+
+- Link do roadmap:
+- ## 📄 Roadmap completo
+O documento preenchido está disponível [aqui](https://github.com/dionatan-hash/mapa-de-habilidades-remuneraveis-dio/blob/main/pdf%20de%20habilidades%20dio.pdf).
+
 
 ## 📄 Licença
 Este projeto está licenciado sob a **MIT License** – uso livre, com atribuição ao autor.
